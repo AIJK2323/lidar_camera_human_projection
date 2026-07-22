@@ -12,9 +12,9 @@ This project combines 3D LiDAR point clouds and RGB camera data to detect humans
 
 ## Additional Hardware
 
-**Power Supply:** 12V Lithium Ion Battery
-**Power Conversion:** 12V 3A (MAX) DC-DC Power Converter (MIN Input 9V, MAX Input 36V)
-**Power Connectors** F2 Female Port Nylon Connectors 16-22 AWG and 4 Pin Molex Connector
+- **Power Supply:** 12V Lithium Ion Battery
+- **Power Conversion:** 12V 3A (MAX) DC-DC Power Converter (MIN Input 9V, MAX Input 36V)
+- **Power Connectors** F2 Female Port Nylon Connectors 16-22 AWG and 4 Pin Molex Connector
 
 ## Software Requirements
 
