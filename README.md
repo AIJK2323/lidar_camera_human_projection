@@ -195,6 +195,13 @@ If you want skeleton cloudpoint logger
 ```bash
 ros2 launch lidar_camera_bringup skeleton_point_logger.launch.py
 ```
+---
+
+If you want human cloudpoints
+
+```bash
+ros2 launch lidar_camera_bringup human_perception.launch.py
+```
 
 ## ROS2 Topics
 
