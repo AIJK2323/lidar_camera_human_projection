@@ -1,0 +1,95 @@
+# ==========================================
+# ROS 2 / Colcon
+# ==========================================
+build/
+install/
+log/
+
+# ==========================================
+# CMake
+# ==========================================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+mediapipe_env/
+fusion_env/
+yolopose_env/
+
+# ==========================================
+# IDEs
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+
+# ==========================================
+# Coverage
+# ==========================================
+.coverage
+coverage.xml
+htmlcov/
+
+# ==========================================
+# Environment Variables
+# ==========================================
+.env
+.env.*
+
+# ==========================================
+# ROS Bags (Uncomment if you don't want to
+# commit recorded datasets)
+# ==========================================
+# *.db3
+# *.mcap
+# *.bag
+
+# ==========================================
+# Machine Learning Models (Optional)
+# Uncomment if models are downloaded rather
+# than part of the repository.
+# ==========================================
+# *.pt
+# *.onnx
+# *.engine
+
+# ==========================================
+# Temporary Files
+# ==========================================
+*.tmp
+*.bak
+*.orig
