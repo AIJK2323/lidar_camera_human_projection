@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="http://download.ros.org/schema/package_format3.xsd"?>
+<package format="3">
+  <name>lidar_skeleton_fusion</name>
+  <version>1.0.0</version>
+  <description>
+    LiDAR-camera sensor fusion node that projects a Seyond Robin W point cloud
+    onto a MediaPipe 2D pose skeleton (from an Intel RealSense D455 image) to
+    publish a sparse 3D human skeleton point cloud.
+  </description>
+  <maintainer email="ayanislam004edu@hmail.com">Ayan Islam</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_eigen</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>eigen</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

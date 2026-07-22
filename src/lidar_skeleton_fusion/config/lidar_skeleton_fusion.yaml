@@ -1,0 +1,16 @@
+lidar_skeleton_fusion_node:
+  ros__parameters:
+    lidar_frame: "seyond"
+    camera_frame: "camera_color_optical_frame"
+    camera_info_topic: "/camera/camera/color/camera_info"
+    lidar_topic: "/iv_points"
+    pose_topic: "/pose_landmarks_2d"
+    output_topic: "/skeleton_3d"
+    pixel_radius: 15.0
+    min_landmark_confidence: 0.5
+    min_range: 0.1
+    max_range: 15.0
+    tf_timeout_sec: 0.05
+    fill_missing_joints: true
+    interpolate_bones: true
+    bone_points_per_segment: 6
