@@ -51,6 +51,16 @@ Follow the instruction steps to install the Seyond LiDAR ROS2 Drivers:
 
 https://github.com/Seyond-Inc/seyond_ros_driver.git
 
+## 4. Clone the repository
+
+```bash
+cd ros2_ws/src
+```
+
+ ```bash
+git clone https://github.com/AIJK2323/lidar_camera_human_projection.git
+```
+---
 
 # MediaPipe Environment Setup
 
@@ -190,14 +200,14 @@ ros2 launch lidar_camera_bringup human_skeleton.launch.py
 
 ---
 
-If you want skeleton cloudpoint logger
+Run this command for skeleton cloudpoint logger
 
 ```bash
 ros2 launch lidar_camera_bringup skeleton_point_logger.launch.py
 ```
 ---
 
-If you want human cloudpoints
+ Run this command for human cloudpoints
 
 ```bash
 ros2 launch lidar_camera_bringup human_perception.launch.py
