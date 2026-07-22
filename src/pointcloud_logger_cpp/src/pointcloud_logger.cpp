@@ -13,7 +13,7 @@ public:
         : Node("pointcloud_logger")
     {
         subscription_ = this->create_subscription<sensor_msgs::msg::PointCloud2>(
-            "/skeleton_3d",
+            "/skeleton_3d",  **Topics can be changed 
             10,
             std::bind(&PointCloudLogger::callback, this, std::placeholders::_1));
 
